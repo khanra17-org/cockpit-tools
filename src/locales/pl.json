@@ -831,6 +831,22 @@
         "invalidLink": "Wpisz prawidłowy link HTTP lub HTTPS.",
         "rememberPlatform": "Zapamiętaj wybór dla tej platformy",
         "launchFailed": "Nie udało się otworzyć przeglądarki. Spróbuj ponownie."
+      },
+      "quotaProjection": {
+        "title": "Prognoza limitu",
+        "caption": "Łączny pozostały limit wyświetlanych kont, bez dalszego użycia",
+        "cycleShort": "Krótkie okna",
+        "cycleLong": "Tygodniowe i dłuższe",
+        "cyclesLabel": "Długość okna limitu",
+        "now": "Teraz",
+        "fullAt": "Pełny {{time}}",
+        "fullNow": "Już pełny",
+        "notFullInRange": "Nie będzie pełny w tym zakresie",
+        "accountsLeft": "≈ {{left}} z {{total}} kont pozostało",
+        "resetsNear": "Resety w pobliżu tej chwili",
+        "allHidden": "Wszystkie linie są ukryte. Włącz jedną w legendzie.",
+        "chartLabel": "Prognoza łącznego pozostałego limitu w czasie",
+        "seriesToggle": "Pokaż lub ukryj {{name}}"
       }
     },
     "sessionSharing": {

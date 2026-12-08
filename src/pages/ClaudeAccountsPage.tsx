@@ -144,6 +144,7 @@ import {
 } from '../utils/claudeCliLaunchPreferences';
 import { ClaudeInstancesContent } from './ClaudeInstancesPage';
 import type { InstanceProfile } from '../types/instance';
+import { QuotaOutlookPanel } from '../components/QuotaOutlookPanel';
 
 const CLAUDE_FLOW_NOTICE_COLLAPSED_KEY = 'agtools.claude.flow_notice_collapsed';
 const CLAUDE_ACCOUNTS_VIEW_MODE_KEY = 'agtools.claude.accounts_view_mode';
@@ -2783,6 +2784,8 @@ export function ClaudeAccountsPage({ subPlatform = 'desktop' }: ClaudeAccountsPa
               </button>
             </div>
           )}
+
+          <QuotaOutlookPanel platform="claude" accounts={filteredAccounts} />
 
           <AccountOverviewToolbar>
             <div className="toolbar-left">

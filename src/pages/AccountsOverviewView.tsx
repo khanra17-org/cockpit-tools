@@ -33,6 +33,7 @@ import { AccountTagFilterDropdown } from '../components/AccountTagFilterDropdown
 import { AccountNoteDialog } from '../components/AccountNoteDialog';
 import { ANTIGRAVITY_CLIENT_LABELS, ANTIGRAVITY_DESKTOP_CLIENTS } from '../utils/antigravityRuntimeTarget';
 import type { AccountsFilterType, useAccountsPageController } from "./AccountsPage";
+import { QuotaOutlookPanel } from '../components/QuotaOutlookPanel';
 
 export type AccountsOverviewViewProps = Omit<ReturnType<typeof useAccountsPageController>,
   'launchAccount' | 'closeLaunchDialog' | 'confirmLaunchSwitch'>;
@@ -285,6 +286,8 @@ export function AccountsOverviewView(props: AccountsOverviewViewProps) {
         <AntigravityCliGuideBanner
           onOpenModal={() => setCliSetupModalOpen(true)}
         />
+
+        <QuotaOutlookPanel platform="antigravity" accounts={filteredAccounts} />
 
         {/* 工具栏 */}
         <AccountOverviewToolbar>
