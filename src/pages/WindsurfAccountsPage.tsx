@@ -88,6 +88,7 @@ import {
   readAccountsOverviewFilterPersistenceEnabled,
   readAccountsOverviewFilterStringArray,
 } from '../utils/accountsOverviewFilterPersistence';
+import { QuotaOutlookPanel } from '../components/QuotaOutlookPanel';
 
 const WINDSURF_FLOW_NOTICE_COLLAPSED_KEY = 'agtools.windsurf.flow_notice_collapsed';
 const WINDSURF_FILTER_PERSISTENCE_SCOPE = normalizeAccountsOverviewScope('Windsurf');
@@ -1337,6 +1338,8 @@ export function WindsurfAccountsPage() {
           <button aria-label={t('common.close')} onClick={() => setMessage(null)}><X size={14} /></button>
         </div>
       )}
+
+      <QuotaOutlookPanel platform="windsurf" accounts={filteredAccounts} />
 
       <AccountOverviewToolbar>
         <div className="toolbar-left">
